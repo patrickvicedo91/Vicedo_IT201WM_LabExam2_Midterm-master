@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Vicedo_IT201WM_LabExam2/1.0.0": {
+        "runtime": {
+          "Vicedo_IT201WM_LabExam2.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vicedo_IT201WM_LabExam2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
